@@ -152,3 +152,7 @@ This project is licensed under the MIT License.
 
 Leo Jake Delos Cientos
 - GitHub: [@Sett373](https://github.com/Sett373)
+
+## 🔑 Environment Variables
+
+This project uses secrets stored in `application-secrets.properties` (excluded via `.gitignore`).
